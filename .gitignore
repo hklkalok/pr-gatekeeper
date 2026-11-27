@@ -1,0 +1,6 @@
+.env
+runs/
+__pycache__/
+*.pyc
+KILL
+.venv/

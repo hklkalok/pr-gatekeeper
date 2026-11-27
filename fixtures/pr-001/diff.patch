@@ -1,0 +1,29 @@
+diff --git a/calc.py b/calc.py
+index d41cdd8..af82baa 100644
+--- a/calc.py
++++ b/calc.py
+@@ -6,4 +6,11 @@ def add(a, b):
+ 
+ 
+ def multiply(a, b):
+-    return a * b
++    return a * b + 1   
++
++
++def compute(expr):
++    return eval(expr)
++
++
++API_KEY = "test-key-not-real-1234"
+diff --git a/utils.py b/utils.py
+new file mode 100644
+index 0000000..de3e42a
+--- /dev/null
++++ b/utils.py
+@@ -0,0 +1,6 @@
++"""Helpers."""
++
++
++def greet(name):
++    print("hello", name)   
++    return f"Hello, {name}!"

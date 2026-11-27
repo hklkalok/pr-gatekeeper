@@ -1,0 +1,17 @@
+{
+  "number": 7,
+  "title": "Add compute() helper and API key config",
+  "author": "octocat",
+  "base_ref": "main",
+  "head_ref": "add-compute",
+  "files": [
+    {
+      "path": "calc.py",
+      "status": "modified"
+    },
+    {
+      "path": "utils.py",
+      "status": "added"
+    }
+  ]
+}

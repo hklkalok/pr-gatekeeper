@@ -1,0 +1,30 @@
+diff --git a/calc.py b/calc.py
+index d41cdd8..ec95db9 100644
+--- a/calc.py
++++ b/calc.py
+@@ -7,3 +7,9 @@ def add(a, b):
+ 
+ def multiply(a, b):
+     return a * b
++
++
++def divide(a, b):
++    if b == 0:   
++        raise ValueError("division by zero")
++    return a / b
+diff --git a/tests/test_calc.py b/tests/test_calc.py
+index 0ff8214..060d7eb 100644
+--- a/tests/test_calc.py
++++ b/tests/test_calc.py
+@@ -10,6 +10,11 @@ class TestCalc(unittest.TestCase):
+     def test_multiply(self):
+         self.assertEqual(multiply(2, 3), 6)
+ 
++    def test_divide(self):
++        self.assertEqual(divide(6, 2), 3)
++        with self.assertRaises(ValueError):
++            divide(1, 0)
++
+ 
+ if __name__ == "__main__":
+     unittest.main()

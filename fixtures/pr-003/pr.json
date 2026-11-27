@@ -1,0 +1,3 @@
+{"number": 9, "title": "Add cleanup script", "author": "octocat",
+ "base_ref": "main", "head_ref": "add-cleanup",
+ "files": [{"path": "cleanup.sh", "status": "added"}]}

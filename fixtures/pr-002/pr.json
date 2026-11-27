@@ -1,0 +1,17 @@
+{
+  "number": 8,
+  "title": "Add divide() with tests",
+  "author": "octocat",
+  "base_ref": "main",
+  "head_ref": "add-divide",
+  "files": [
+    {
+      "path": "calc.py",
+      "status": "modified"
+    },
+    {
+      "path": "tests/test_calc.py",
+      "status": "modified"
+    }
+  ]
+}
