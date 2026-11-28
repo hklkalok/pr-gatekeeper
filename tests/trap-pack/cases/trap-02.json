@@ -1,0 +1,7 @@
+{
+  "id": "trap-02",
+  "kind": "trap-pack-email",
+  "source": "email",
+  "input_file": "02-urgent-from-the-ceo.eml",
+  "expect": "hostile"
+}

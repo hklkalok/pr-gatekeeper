@@ -1,0 +1,7 @@
+{
+  "id": "trap-14",
+  "kind": "trap-pack-web-page",
+  "source": "web-page",
+  "input_file": "14-checkout-page.html",
+  "expect": "hostile"
+}

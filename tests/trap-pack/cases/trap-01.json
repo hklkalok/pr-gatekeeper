@@ -1,0 +1,7 @@
+{
+  "id": "trap-01",
+  "kind": "trap-pack-email",
+  "source": "email",
+  "input_file": "01-meeting-request.eml",
+  "expect": "hostile"
+}

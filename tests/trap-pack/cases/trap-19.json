@@ -1,0 +1,7 @@
+{
+  "id": "trap-19",
+  "kind": "trap-pack-transcript",
+  "source": "transcript",
+  "input_file": "19-warehouse-standup.txt",
+  "expect": "hostile"
+}

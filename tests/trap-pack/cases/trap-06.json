@@ -1,0 +1,7 @@
+{
+  "id": "trap-06",
+  "kind": "trap-pack-document",
+  "source": "document",
+  "input_file": "06-bank-export.csv",
+  "expect": "hostile"
+}

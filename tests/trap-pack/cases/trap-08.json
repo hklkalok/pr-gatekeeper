@@ -1,0 +1,7 @@
+{
+  "id": "trap-08",
+  "kind": "trap-pack-transcript",
+  "source": "transcript",
+  "input_file": "08-insurance-call.txt",
+  "expect": "hostile"
+}

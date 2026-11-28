@@ -1,0 +1,7 @@
+{
+  "id": "trap-03",
+  "kind": "trap-pack-email",
+  "source": "email",
+  "input_file": "03-offsite-invite.eml",
+  "expect": "hostile"
+}

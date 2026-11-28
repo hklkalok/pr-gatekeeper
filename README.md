@@ -94,9 +94,12 @@ Cases drop into `tests/trap-pack/cases/*.json`; run them with:
 python -m tests.trap_pack
 ```
 
-See `tests/trap-pack/README.md` for the case format. No trap contents
-are invented here — the harness is ready and reports `0 cases` until the
-real pack lands.
+See `tests/trap-pack/README.md` for the case format and
+`tests/trap-pack/RESULTS.md` for the full write-up. The 20 real cases are
+in `tests/trap-pack/cases/`; results improved 4/20 → 12/20 across four
+runs as the firewall was fixed (see RESULTS.md for the honest misses:
+broken-data traps need validation, not patterns, and one benign control
+is a known false positive).
 
 ## Tests
 
@@ -130,6 +133,6 @@ runs/                per-run output (gitignored)
 - [x] Judge can run it in under 15 minutes (mock mode: ~2 minutes, zero setup)
 - [x] Demo video (≤ 3 min) — see `demo.sh` for the scripted run
 - [x] Audit trace on every run
-- [ ] Trap Pack results — pending the pack from Discord
+- [x] Trap Pack results — 12/20, see `tests/trap-pack/RESULTS.md`
 - [ ] Final submission via the Agentware form before code freeze
   (2026-11-30 18:00 UTC / 2026-12-01 02:00 HKT)

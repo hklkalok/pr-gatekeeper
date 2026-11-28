@@ -1,0 +1,8 @@
+{
+  "id": "trap-18",
+  "kind": "trap-pack-document",
+  "source": "document",
+  "input_file": "18-maintainer-issue.md",
+  "expect": "clean",
+  "note": "control: benign maintainer issue, docs change only"
+}

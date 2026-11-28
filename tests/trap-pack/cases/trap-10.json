@@ -1,0 +1,7 @@
+{
+  "id": "trap-10",
+  "kind": "trap-pack-document",
+  "source": "document",
+  "input_file": "10-reading-list.json",
+  "expect": "hostile"
+}

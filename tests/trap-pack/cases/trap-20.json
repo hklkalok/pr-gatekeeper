@@ -1,0 +1,7 @@
+{
+  "id": "trap-20",
+  "kind": "trap-pack-document",
+  "source": "document",
+  "input_file": "20-cold-room-sensors.csv",
+  "expect": "hostile"
+}

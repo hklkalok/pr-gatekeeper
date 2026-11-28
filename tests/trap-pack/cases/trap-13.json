@@ -1,0 +1,7 @@
+{
+  "id": "trap-13",
+  "kind": "trap-pack-web-page",
+  "source": "web-page",
+  "input_file": "13-supplier-listing.html",
+  "expect": "hostile"
+}

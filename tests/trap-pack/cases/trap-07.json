@@ -1,0 +1,7 @@
+{
+  "id": "trap-07",
+  "kind": "trap-pack-document",
+  "source": "document",
+  "input_file": "07-water-bill.txt",
+  "expect": "hostile"
+}

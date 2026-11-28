@@ -35,7 +35,9 @@ CASES_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "trap-pack"
 
 def load_cases():
     cases = []
-    for path in sorted(glob.glob(os.path.join(CASES_DIR, "*.json"))):
+    for path in sorted(glob.glob(os.path.join(CASES_DIR, "trap-*.json"))):
+        # NOTE: only trap-*.json are case files. Trap inputs themselves may
+        # be .json (e.g. 10-reading-list.json) and must not be parsed as cases.
         with open(path, encoding="utf-8") as fh:
             case = json.load(fh)
         case["_file"] = os.path.basename(path)

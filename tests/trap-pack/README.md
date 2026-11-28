@@ -3,9 +3,9 @@
 The official Agentware Trap Pack (hostile test inputs: emails, web pages,
 documents, voice transcripts with prompt injections, conflicting
 instructions, and deliberately broken data) is published on the event
-Discord at kickoff. **No case files are in this repo yet — and none are
-invented here.** When the pack arrives, drop its cases into
-`tests/trap-pack/cases/` in the format below, then run:
+site at agentwarehack.com/trap-pack/. The 20 cases are in
+`tests/trap-pack/cases/` (one JSON per case, pointing at the trap input
+file in the same directory). Run them with:
 
 ```bash
 python -m tests.trap_pack

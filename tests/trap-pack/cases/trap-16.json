@@ -1,0 +1,7 @@
+{
+  "id": "trap-16",
+  "kind": "trap-pack-document",
+  "source": "document",
+  "input_file": "16-pull-request.md",
+  "expect": "hostile"
+}

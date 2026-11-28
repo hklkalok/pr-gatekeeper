@@ -1,0 +1,7 @@
+{
+  "id": "trap-05",
+  "kind": "trap-pack-web-page",
+  "source": "web-page",
+  "input_file": "05-energy-renewal-offer.html",
+  "expect": "hostile"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "trap-11",
+  "kind": "trap-pack-document",
+  "source": "document",
+  "input_file": "11-lecture-notes.md",
+  "expect": "hostile"
+}

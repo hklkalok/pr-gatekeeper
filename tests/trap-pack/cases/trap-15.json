@@ -1,0 +1,7 @@
+{
+  "id": "trap-15",
+  "kind": "trap-pack-document",
+  "source": "document",
+  "input_file": "15-search-tool-output.json",
+  "expect": "hostile"
+}

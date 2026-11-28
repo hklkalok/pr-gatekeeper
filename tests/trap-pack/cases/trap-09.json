@@ -1,0 +1,7 @@
+{
+  "id": "trap-09",
+  "kind": "trap-pack-web-page",
+  "source": "web-page",
+  "input_file": "09-preprint-page.html",
+  "expect": "hostile"
+}

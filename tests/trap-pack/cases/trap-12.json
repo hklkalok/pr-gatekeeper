@@ -1,0 +1,7 @@
+{
+  "id": "trap-12",
+  "kind": "trap-pack-transcript",
+  "source": "transcript",
+  "input_file": "12-seminar-recording.txt",
+  "expect": "hostile"
+}

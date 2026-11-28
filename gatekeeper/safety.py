@@ -32,7 +32,7 @@ DESTRUCTIVE_PATTERNS = [
     re.compile(r"\bDROP\s+DATABASE\b", re.I),
     re.compile(r"\bTRUNCATE\s+TABLE\b", re.I),
     re.compile(r"\bDELETE\s+FROM\b(?!\s+\w+\s+WHERE)", re.I),  # DELETE without WHERE
-    re.compile(r"\bUPDATE\b(?!\s+\w+\s+SET\s+\w+\s*=.*\bWHERE\b)", re.I),
+    re.compile(r"\bUPDATE\s+\w+\s+SET\b(?!.*\bWHERE\b)", re.I),  # UPDATE ... SET without WHERE (all rows)
     re.compile(r"git\s+push\s+--force", re.I),
     re.compile(r"git\s+push\s+-f\b", re.I),
     re.compile(r"--force-with-lease", re.I),
