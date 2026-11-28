@@ -9,6 +9,9 @@ fixes itself — with guardrails enforced in code, a kill switch, and a
 full audit trace of every run. It is built to be the agent you would
 leave running unattended: it does the job, and it knows when to stop.
 
+Demo video (90 s, silent, on-screen text): [docs/demo.mp4](docs/demo.mp4) —
+one complete unattended run in mock mode, built from real run traces.
+
 ## 30-second demo (no credentials needed)
 
 ```bash
