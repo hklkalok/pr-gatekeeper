@@ -1,0 +1,5 @@
+{
+  "run_id": "20261128-090116-145b40",
+  "outcome": "killed",
+  "reason": "Kill switch active during phase 'post-review'. Remove KILL (or unset GATEKEEPER_KILL) to resume."
+}
