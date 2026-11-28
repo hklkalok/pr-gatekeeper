@@ -1,0 +1,3 @@
+# Agentware 2026 submission metadata (advisory layout in the brief).
+track = "Developer Workflow"
+pitch = "Autonomous PR gatekeeper: reads the diff, runs tests, flags risky changes, leaves line comments and pushes trivial fixes itself — with kill switch and audit trail."
